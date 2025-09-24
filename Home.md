@@ -1,1 +1,3 @@
-Welcome to the niri-companion wiki!
+# niri-companion
+
+Test
